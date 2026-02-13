@@ -1,0 +1,15 @@
+export const defaultProducts = [
+  { id: 'p1', name: 'Used Lingerie Set', price: 75, category: 'products', emoji: '👙', description: 'Worn once, includes signed polaroid' },
+  { id: 'p2', name: 'Custom Photo Set (10)', price: 50, category: 'products', emoji: '📸', description: 'Personalized photo bundle' },
+  { id: 'p3', name: 'Signed Poster', price: 35, category: 'products', emoji: '🖼️', description: 'Autographed 18x24 poster' },
+  { id: 'p4', name: 'Custom Video Message', price: 100, category: 'products', emoji: '🎬', description: '60-second custom video' },
+  { id: 'p5', name: 'Mystery Box', price: 150, category: 'products', emoji: '🎁', description: 'Surprise items + personal touch' },
+  { id: 'c1', name: 'Diva T-Shirt', price: 45, category: 'clothing', emoji: '👕', description: 'Premium cotton, Notorious Diva logo' },
+  { id: 'c2', name: 'Diva Hoodie', price: 85, category: 'clothing', emoji: '🧥', description: 'Cozy fleece with embroidered crown' },
+  { id: 'c3', name: 'Diva Hat', price: 35, category: 'clothing', emoji: '🧢', description: 'Adjustable cap with TK logo' },
+  { id: 'c4', name: 'Diva Tank Top', price: 35, category: 'clothing', emoji: '👚', description: 'Slim fit, pink gradient print' },
+  { id: 's1', name: 'Lingerie Cleaning Service', price: 50, category: 'services', emoji: '✨', description: 'Premium hand-wash + gift wrap' },
+  { id: 's2', name: 'Dinner Date', price: 500, category: 'services', emoji: '🍽️', description: 'Fine dining experience' },
+  { id: 's3', name: 'Gaming Date', price: 200, category: 'services', emoji: '🎮', description: '2-hour gaming session together' },
+  { id: 's4', name: 'Massage Experience', price: 300, category: 'services', emoji: '💆', description: '60-minute relaxation massage' },
+];
